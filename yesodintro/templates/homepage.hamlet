@@ -16,6 +16,7 @@
             <div .col-lg-12>
                 <div .page-header>
                     <h1 #start>Starting
+                    <a href=@{GreetR "Daniel"}> Greetings!
 
                     <p>
                         Now that you have a working project you should use the
